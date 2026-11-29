@@ -4,7 +4,7 @@ const quizMetadata = [
         text: "[1~4] 다음 그림을 보고 맞는 단어나 문장을 고르십시오.",
         num: "1.",
         detail: "",
-        image: "eps13_q01_subway_card.png",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-01.webp",
         options: [
             { text: "여권입니다." },
             { text: "교통카드입니다." },
@@ -19,7 +19,7 @@ const quizMetadata = [
         text: "[1~4] 다음 그림을 보고 맞는 단어나 문장을 고르십시오.",
         num: "2.",
         detail: "",
-        image: "eps13_q02_greenhouse_watering.png",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-02.webp",
         options: [
             { text: "비닐하우스에서 작물에 물을 주고 있습니다." },
             { text: "축사에서 소에게 건초를 주고 있습니다." },
@@ -34,7 +34,7 @@ const quizMetadata = [
         text: "[1~4] 다음 그림을 보고 맞는 단어나 문장을 고르십시오.",
         num: "3.",
         detail: "",
-        image: "eps13_q03_insulating_gloves.png",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-03.webp",
         options: [
             { text: "방진마스크입니다." },
             { text: "절연장갑입니다." },
@@ -49,7 +49,7 @@ const quizMetadata = [
         text: "[1~4] 다음 그림을 보고 맞는 단어나 문장을 고르십시오.",
         num: "4.",
         detail: "",
-        image: "eps13_q04_sorting_trash.png",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-04.webp",
         options: [
             { text: "은행에서 돈을 찾고 있습니다." },
             { text: "우체국에서 소포를 보내고 있습니다." },
@@ -93,8 +93,7 @@ const quizMetadata = [
     {
         text: "[7~10] 다음 글을 읽고 물음에 답하십시오.",
         num: "7. 우체국 영업시간과 소포 접수 안내 중 옳은 것은 무엇입니까?",
-        detail: "[우체국 이용 안내]\n- 창구 운영: 평일 09:00 ~ 18:00 (주말 및 공휴일 휴무)\n- 일반 소포 및 등기우편 접수 가능\n※ 소포 발송 전 물품 내용을 정확히 말씀해 주시기 바랍니다.",
-        image: "",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-07.webp",
         options: [
             { text: "일요일 오후에도 창구에서 소포를 보낼 수 있습니다." },
             { text: "평일 오후 6시까지 창구 업무를 합니다." },
@@ -109,7 +108,7 @@ const quizMetadata = [
         text: "[7~10] 다음 글을 읽고 물음에 답하십시오.",
         num: "8. 이 표지판이 있는 곳에서 지켜야 할 사항은 무엇입니까?",
         detail: "",
-        image: "eps13_q08_wear_earmuffs.png",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-08.webp",
         options: [
             { text: "소음으로부터 귀를 보호하기 위해 귀마개를 착용해야 합니다." },
             { text: "바닥이 미끄러우니 뛰지 말아야 합니다." },
@@ -138,8 +137,7 @@ const quizMetadata = [
     {
         text: "[7~10] 다음 글을 읽고 물음에 답하십시오.",
         num: "10. 기숙사 생활 규칙 안내문과 다른 것은 무엇입니까?",
-        detail: "[기숙사 생활 안내]\n- 밤 11시 이후에는 조용히 해 주십시오.\n- 세탁기와 건조기는 공용 공간에서 순서대로 사용해 주십시오.\n- 쓰레기는 정해진 요일에 분리수거해 주십시오.\n- 방 안에서 요리할 때는 반드시 창문을 열고 환기해 주십시오.",
-        image: "",
+        image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-10.webp",
         options: [
             { text: "밤 11시 이후에는 소음을 줄여야 합니다." },
             { text: "세탁기는 순서대로 사용합니다." },
@@ -300,14 +298,12 @@ const quizMetadata = [
         points: 2.5
     },
 
-    // --- LISTENING SECTION (듣기 21~40) ---
-    // Q21 & Q22: subtle visual/lexical differences requiring careful observation
+
     {
         text: "[21~22] 들은 것을 고르십시오.",
         num: "21.",
         image: "",
-        audio: "eps13_q21_listening.mp3",
-        script: "남: 세탁기",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-21.mp3",
         options: [
             { text: "식세기" },
             { text: "청소기" },
@@ -322,8 +318,7 @@ const quizMetadata = [
         text: "[21~22] 들은 것을 고르십시오.",
         num: "22.",
         image: "",
-        audio: "eps13_q22_listening.mp3",
-        script: "여: 모종삽으로 흙을 파고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-22.mp3",
         options: [
             { text: "호미로 흙을 파고 있습니다." },
             { text: "모종삽으로 흙을 파고 있습니다." },
@@ -338,13 +333,12 @@ const quizMetadata = [
         text: "[23~28] 듣고 알맞은 그림을 고르십시오.",
         num: "23.",
         image: "",
-        audio: "eps13_q23_listening.mp3",
-        script: "남: 은행 창구에서 돈을 찾고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-23.mp3",
         options: [
-            { image: "eps13_q23_opt1_bank.png" },
-            { image: "eps13_q23_opt2_post_office.png" },
-            { image: "eps13_q23_opt3_pharmacy.png" },
-            { image: "eps13_q23_opt4_market.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-23-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b8-34-2.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b6-26-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b9-34-3.webp" }
         ],
         correct: 0,
         points: 2.5
@@ -354,13 +348,12 @@ const quizMetadata = [
         text: "[23~28] 듣고 알맞은 그림을 고르십시오.",
         num: "24.",
         image: "",
-        audio: "eps13_q24_listening.mp3",
-        script: "여: 밭에서 고추를 따고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-24.mp3",
         options: [
-            { image: "eps13_q24_opt1_harvesting_peppers.png" },
-            { image: "eps13_q24_opt2_welding.png" },
-            { image: "eps13_q24_opt3_forklift.png" },
-            { image: "eps13_q24_opt4_sweeping.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b7-26-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b8-03.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-24-3.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b11-25-4.webp" }
         ],
         correct: 2,
         points: 2.5
@@ -370,13 +363,12 @@ const quizMetadata = [
         text: "[23~28] 듣고 알맞은 그림을 고르십시오.",
         num: "25.",
         image: "",
-        audio: "eps13_q25_listening.mp3",
-        script: "남: 보안경을 쓰고 용접을 하고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-25.mp3",
         options: [
-            { image: "eps13_q25_opt1_welding_goggles.png" },
-            { image: "eps13_q25_opt2_cooking.png" },
-            { image: "eps13_q25_opt3_driving_bus.png" },
-            { image: "eps13_q25_opt4_washing_hands.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b7-25-4.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-25-2.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b6-25-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b6-08.webp" }
         ],
         correct: 1,
         points: 2.5
@@ -386,13 +378,12 @@ const quizMetadata = [
         text: "[23~28] 듣고 알맞은 그림을 고르십시오.",
         num: "26.",
         image: "",
-        audio: "eps13_q26_listening.mp3",
-        script: "여: 구급함에서 밴드를 꺼내고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-26.mp3",
         options: [
-            { image: "eps13_q26_opt1_first_aid_bandage.png" },
-            { image: "eps13_q26_opt2_helmet.png" },
-            { image: "eps13_q26_opt3_boots.png" },
-            { image: "eps13_q26_opt4_earmuffs.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b11-04.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/10/gpt22-27-1.jpg" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b1-25-4.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-26-4.webp" }
         ],
         correct: 3,
         points: 2.5
@@ -402,13 +393,12 @@ const quizMetadata = [
         text: "[23~28] 듣고 알맞은 그림을 고르십시오.",
         num: "27.",
         image: "",
-        audio: "eps13_q27_listening.mp3",
-        script: "남: 손수레에 짐을 싣고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-27.mp3",
         options: [
-            { image: "eps13_q27_opt1_handcart.png" },
-            { image: "eps13_q27_opt2_bicycle.png" },
-            { image: "eps13_q27_opt3_airplane.png" },
-            { image: "eps13_q27_opt4_ship.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-27-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b10-35-4.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b6-28-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt24-34-2.webp" }
         ],
         correct: 0,
         points: 2.5
@@ -418,13 +408,12 @@ const quizMetadata = [
         text: "[23~28] 듣고 알맞은 그림을 고르십시오.",
         num: "28.",
         image: "",
-        audio: "eps13_q28_listening.mp3",
-        script: "여: 대걸레로 바닥을 닦고 있습니다.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-28.mp3",
         options: [
-            { image: "eps13_q28_opt1_mopping.png" },
-            { image: "eps13_q28_opt2_hammering.png" },
-            { image: "eps13_q28_opt3_sawing.png" },
-            { image: "eps13_q28_opt4_measuring.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-28-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt24-26-3.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt25-01.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b8-23-3.webp" }
         ],
         correct: 0,
         points: 2.5
@@ -434,8 +423,7 @@ const quizMetadata = [
         text: "29~32 듣고 알맞은 대답을 고르십시오.",
         num: "29.",
         image: "",
-        audio: "eps13_q29_listening.mp3",
-        script: "여: 오늘 점심에 뭘 드실 거예요?",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-29.mp3",
         options: [
             { text: "버스를 타고 왔어요." },
             { text: "오후 2시에 끝나요." },
@@ -450,8 +438,7 @@ const quizMetadata = [
         text: "29~32 듣고 알맞은 대답을 고르십시오.",
         num: "30.",
         image: "",
-        audio: "eps13_q30_listening.mp3",
-        script: "남: 일하다가 다치면 어디에 연락해야 해요?",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-30.mp3",
         options: [
             { text: "마트에 가서 과일을 사세요." },
             { text: "영화를 보러 가세요." },
@@ -466,8 +453,7 @@ const quizMetadata = [
         text: "29~32 듣고 알맞은 대답을 고르십시오.",
         num: "31.",
         image: "",
-        audio: "eps13_q31_listening.mp3",
-        script: "여: 한국 생활이 어때요?",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-31.mp3",
         options: [
             { text: "처음엔 낯설었지만 지금은 괜찮아요." },
             { text: "사과가 세 개 있어요." },
@@ -482,8 +468,7 @@ const quizMetadata = [
         text: "29~32 듣고 알맞은 대답을 고르십시오.",
         num: "32.",
         image: "",
-        audio: "eps13_q32_listening.mp3",
-        script: "남: 기숙사 세탁기는 언제까지 쓸 수 있어요?",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-32.mp3",
         options: [
             { text: "어제 빨래를 했어요." },
             { text: "세제가 아주 좋아요." },
@@ -498,8 +483,7 @@ const quizMetadata = [
         text: "[33] 이어지는 말을 고르십시오.",
         num: "33.",
         image: "",
-        audio: "eps13_q33_listening.mp3",
-        script: "여: 고향에 계신 부모님께 안부 전해 주세요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-33.mp3",
         options: [
             { text: "아니요, 아직 안 먹었어요." },
             { text: "네, 내일 뵙겠습니다." },
@@ -514,13 +498,12 @@ const quizMetadata = [
         text: "34~36 듣고 알맞은 그림을 고르십시오.",
         num: "34.",
         image: "",
-        audio: "eps13_q34_listening.mp3",
-        script: "남: 소음이 크니까 귀마개를 끼세요.\n여: 네, 서랍에서 꺼내 낄게요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-34.mp3",
         options: [
-            { image: "eps13_q34_opt1_earmuffs.png" },
-            { image: "eps13_q34_opt2_helmet.png" },
-            { image: "eps13_q34_opt3_boots.png" },
-            { image: "eps13_q34_opt4_gloves.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-34-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/10/gpt18-24-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/10/gpt18-25-3.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/10/gpt18-25-2.webp" }
         ],
         correct: 0,
         points: 2.5
@@ -530,13 +513,12 @@ const quizMetadata = [
         text: "34~36 듣고 알맞은 그림을 고르십시오.",
         num: "35.",
         image: "",
-        audio: "eps13_q35_listening.mp3",
-        script: "여: 농장에서 흙을 파려면 뭐가 필요해요?\n남: 모종삽을 가져오면 돼요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-35.mp3",
         options: [
-            { image: "eps13_q35_opt1_trowel.png" },
-            { image: "eps13_q35_opt2_hammer.png" },
-            { image: "eps13_q35_opt3_saw.png" },
-            { image: "eps13_q35_opt4_wrench.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-35-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b6-34-1.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/10/gpt18-26-3.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b7-36-2.webp" }
         ],
         correct: 0,
         points: 2.5
@@ -546,26 +528,24 @@ const quizMetadata = [
         text: "34~36 듣고 알맞은 그림을 고르십시오.",
         num: "36.",
         image: "",
-        audio: "eps13_q36_listening.mp3",
-        script: "남: 소포를 보내려고 하는데 어디로 가야 해요?\n여: 저기 우체국으로 가세요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-36.mp3",
         options: [
-            { image: "eps13_q36_opt1_post_office.png" },
-            { image: "eps13_q36_opt2_bank.png" },
-            { image: "eps13_q36_opt3_hospital.png" },
-            { image: "eps13_q36_opt4_subway.png" }
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b7-35-3.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b7-35-4.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b9-36-4.webp" },
+            { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b7-35-2.webp" }
         ],
         correct: 0,
         points: 2.5
     },
 
-    // --- SHORTER DIALOGUE SCRIPTS (37~40) ---
+    
     {
         text: "[37~40] 대화를 듣고 물음에 답하십시오.",
         num: "37. 여자는 어디에 가려고 합니까?",
         detail: "",
         image: "",
-        audio: "eps13_q37_listening.mp3",
-        script: "남: 지수 씨, 점심시간에 어디 가세요?\n여: 고향에 돈을 보내려고 은행에 가요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-37.mp3",
         options: [
             { text: "은행" },
             { text: "병원" },
@@ -581,8 +561,7 @@ const quizMetadata = [
         num: "38. 두 사람은 주말에 무엇을 할 예정입니까?",
         detail: "",
         image: "",
-        audio: "eps13_q38_listening.mp3",
-        script: "여: 이번 토요일에 같이 영화 볼래요?\n남: 좋아요. 저녁에 보고 같이 밥도 먹어요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-38.mp3",
         options: [
             { text: "영화 보기와 식사하기" },
             { text: "이사하기와 청소하기" },
@@ -598,8 +577,7 @@ const quizMetadata = [
         num: "39. 남자는 왜 약국에 갑니까?",
         detail: "",
         image: "",
-        audio: "eps13_q39_listening.mp3",
-        script: "남: 목이 좀 아픈데 약국에 다녀올게요.\n여: 네, 감기약 잘 사 가지고 오세요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-39.mp3",
         options: [
             { text: "감기약을 사려고" },
             { text: "우표를 사려고" },
@@ -615,8 +593,7 @@ const quizMetadata = [
         num: "40. 여자는 오늘 무엇을 할 것입니까?",
         detail: "",
         image: "",
-        audio: "eps13_q40_listening.mp3",
-        script: "여: 오늘 퇴근 후에 기숙사 방을 청소할 거예요.\n남: 저도 같이 도울게요.",
+        audio: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b13-40.mp3",
         options: [
             { text: "기숙사 방 청소하기" },
             { text: "회사 회식 참석하기" },
