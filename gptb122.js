@@ -1,6 +1,6 @@
 const quizMetadata = [
     {
-        text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+        text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
         num: "1.",
         detail: "",
         image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-01.webp",
@@ -15,7 +15,7 @@ const quizMetadata = [
         points: 2.5
     },
     {
-        text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+        text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
         num: "2.",
         detail: "",
         image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-02.webp",
@@ -30,7 +30,7 @@ const quizMetadata = [
         points: 2.5
     },
     {
-        text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+        text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
         num: "3.",
         detail: "",
         image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-03.webp",
@@ -45,7 +45,7 @@ const quizMetadata = [
         points: 2.5
     },
     {
-        text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+        text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
         num: "4.",
         detail: "",
         image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-04.webp",
