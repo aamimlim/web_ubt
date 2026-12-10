@@ -1,7 +1,7 @@
 const quizMetadata = [
 
   {
-    text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+    text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
     num: "1.",
     detail: "",
     image: "set43-q1.png",
@@ -16,7 +16,7 @@ const quizMetadata = [
     points: 2.5
   },
   {
-    text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+    text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
     num: "2.",
     detail: "",
     image: "set43-q2.png",
@@ -31,7 +31,7 @@ const quizMetadata = [
     points: 2.5
   },
   {
-    text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+    text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
     num: "3.",
     detail: "",
     image: "set43-q3.png",
@@ -46,7 +46,7 @@ const quizMetadata = [
     points: 2.5
   },
   {
-    text: "다음 그림을 보고 맞는 문장을 고르십시오.",
+    text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
     num: "4.",
     detail: "",
     image: "set43-q4.png",
@@ -153,7 +153,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q11~16
   {
     text: "[11~16] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
     num: "11.",
@@ -245,7 +244,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q17~18
   {
     text: "[17~18] 다음 질문에 답하십시오.",
     num: "17.",
