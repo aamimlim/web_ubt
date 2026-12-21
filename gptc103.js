@@ -1,5 +1,4 @@
 const quizMetadata = [
-  // Q1–4
   {
     text: "[1~4] 다음 그림을 보고 맞는 문장을 고르십시오.",
     num: "1.",
@@ -61,7 +60,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q5–6
   {
     text: "[5~6] 다음 중 밑줄 친 부분이 맞는 것은 무엇입니까?",
     num: "5.",
@@ -93,7 +91,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q7–10
   {
     text: "[7~10] 다음을 읽고 물음에 답하십시오.",
     num: "7. 이 안내문의 내용과 같은 것은 무엇입니까?",
@@ -155,7 +152,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q11–16
   {
     text: "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
     num: "11. ",
@@ -247,7 +243,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q17–18
   {
     text: "[17~18] 다음 질문에 답하십시오.",
     num: "17. 다음 설명에 알맞은 단어는 무엇입니까?",
@@ -279,7 +274,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q19–20
   {
     text: "[19~20] 다음을 읽고 물음에 답하십시오.",
     num: "19. 이 안내문의 내용과 같은 것은 무엇입니까?",
@@ -311,7 +305,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q21–22
   {
     text: "다음을 듣고 알맞은 단어를 고르십시오.",
     num: "21.",
@@ -343,7 +336,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q23–28: image-only options
   {
     text: "[23~28] 다음을 듣고 알맞은 그림을 고르십시오.",
     num: "23.",
@@ -435,7 +427,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q29–32: question/request only; choose an appropriate response
   {
     text: "[29~32] 다음을 듣고 알맞은 대답을 고르십시오.",
     num: "29.",
@@ -497,7 +488,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q33
   {
     text: "다음을 듣고 이어질 말로 알맞은 것을 고르십시오.",
     num: "33.",
@@ -514,7 +504,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q34–36: image-only options
   {
     text: "[34~36] 다음 대화를 듣고 알맞은 그림을 고르십시오.",
     num: "34.",
@@ -561,7 +550,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q37–40
   {
     text: "[37~40] 다음을 듣고 물음에 답하십시오.",
     num: "37. 남자는 무엇을 하려고 합니까?",
