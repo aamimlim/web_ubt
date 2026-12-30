@@ -330,7 +330,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q23–28
   {
     text: "[23~28] 다음을 듣고 알맞은 그림을 고르십시오.",
     num: "23.",
@@ -422,7 +421,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q29–32
   {
     text: "[29~32] 다음을 듣고 알맞은 대답을 고르십시오.",
     num: "29.",
@@ -484,7 +482,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q33
   {
     text: "[33] 다음을 듣고 이어질 말로 알맞은 것을 고르십시오.",
     num: "33.",
@@ -501,7 +498,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q34–36
   {
     text: "[34~36] 다음 대화를 듣고 알맞은 그림을 고르십시오.",
     num: "34.",
@@ -548,7 +544,6 @@ const quizMetadata = [
     points: 2.5
   },
 
-  // Q37–40
   {
     text: "[37~40] 다음을 듣고 물음에 답하십시오.",
     num: "37. 여자는 무엇에 대해 이야기하고 있습니까?",
