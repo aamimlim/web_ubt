@@ -5,7 +5,7 @@ const quizMetadata = [
     text: "[1~4] 다음 그림을 보고 알맞은 문장을 고르십시오.",
     num: "1.",
     detail: "",
-    image: "set55-q1.png",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-01.webp",
     audio: "",
     options: [
       { text: "여자가 가죽에 구멍을 뚫고 있습니다." },
@@ -20,7 +20,7 @@ const quizMetadata = [
     text: "[1~4] 다음 그림을 보고 알맞은 문장을 고르십시오.",
     num: "2.",
     detail: "",
-    image: "set55-q2.png",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-02.webp",
     audio: "",
     options: [
       { text: "남자가 나무 바닥에 왁스를 바르고 있습니다." },
@@ -35,7 +35,7 @@ const quizMetadata = [
     text: "[1~4] 다음 그림을 보고 알맞은 문장을 고르십시오.",
     num: "3.",
     detail: "",
-    image: "set55-q3.png",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-03.webp",
     audio: "",
     options: [
       { text: "여자가 봉투에 우표를 붙이고 있습니다." },
@@ -50,7 +50,7 @@ const quizMetadata = [
     text: "[1~4] 다음 그림을 보고 알맞은 문장을 고르십시오.",
     num: "4.",
     detail: "",
-    image: "set55-q4.png",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-04.webp",
     audio: "",
     options: [
       { text: "남자가 여행 가방의 손잡이를 잡고 있습니다." },
@@ -96,8 +96,8 @@ const quizMetadata = [
   {
     text: "[7~10] 다음을 읽고 물음에 답하십시오.",
     num: "7. 이 안내문의 내용과 같은 것은 무엇입니까?",
-    detail: "시민 천연염색 체험실 이용 안내\n\n이용 시간: 오전 10시~오후 5시\n휴관일: 매주 수요일\n이용 대상: 만 16세 이상 시민\n체험 비용: 재료에 따라 다름\n위치: 문화예술회관 별관 2층\n\n이용 방법\n- 체험을 원하는 사람은 홈페이지에서 날짜를 예약하십시오.\n- 예약은 이용일 2주 전부터 가능합니다.\n- 예약 시간보다 10분 일찍 도착해 주십시오.\n- 염색 작업 중에는 앞치마와 보호 장갑을 착용하십시오.\n- 사용한 작업대와 도구는 깨끗하게 정리하십시오.\n- 예약 취소는 이용 하루 전까지 가능합니다.",
-    image: "set55-q7.png",
+    detail: "",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-07.webp",
     audio: "",
     options: [
       { text: "매주 수요일에도 체험실을 이용할 수 있습니다." },
@@ -141,8 +141,8 @@ const quizMetadata = [
   {
     text: "[7~10] 다음을 읽고 물음에 답하십시오.",
     num: "10. 다음은 시민들이 가장 관심 있는 환경 교육 주제입니다. 가장 많은 것은 무엇입니까?",
-    detail: "시민 환경 교육 관심 주제\n\n대기 오염: 15%\n해양 생태계: 30%\n토양 보호: 20%\n산림 관리: 25%\n소음 문제: 10%",
-    image: "set55-q10.png",
+    detail: "",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-10.webp",
     audio: "",
     options: [
       { text: "산림 관리" },
@@ -279,8 +279,8 @@ const quizMetadata = [
   {
     text: "다음 안내문을 읽고 물음에 답하십시오.",
     num: "19. 이 행사의 내용과 같은 것은 무엇입니까?",
-    detail: "우리 동네 천연 비누 만들기 교실\n\n일시: 2027년 12월 11일 토요일 오후 1시~3시\n장소: 주민문화센터 3층 공예실\n참가 대상: 성인 주민\n참가비: 4,000원\n활동 내용: 식물성 재료를 이용한 천연 비누 만들기\n신청 기간: 11월 22일~12월 5일\n신청 방법: 주민문화센터 홈페이지\n모집 인원: 20명\n\n안내 사항\n- 비누 재료와 포장 용기는 현장에서 제공합니다.\n- 개인 앞치마를 준비해 주십시오.\n- 신청 후 참가비를 입금해야 예약이 완료됩니다.\n- 완성한 비누는 굳힌 후 일주일 뒤에 찾아갈 수 있습니다.\n- 신청 인원이 많으면 접수가 일찍 마감될 수 있습니다.",
-    image: "set55-q19.png",
+    detail: "",
+    image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-19.webp",
     audio: "",
     options: [
       { text: "어린이만 참가할 수 있습니다." },
@@ -312,7 +312,7 @@ const quizMetadata = [
     num: "21. 다음 단어를 듣고 알맞은 것을 고르십시오.",
     detail: "",
     image: "",
-    audio: "풍향",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-21.mp3",
     options: [
       { text: "바람이 부는 방향" },
       { text: "바람이 부는 속도" },
@@ -327,7 +327,7 @@ const quizMetadata = [
     num: "22. 다음 문장을 듣고 알맞은 것을 고르십시오.",
     detail: "",
     image: "",
-    audio: "이 용액은 사용하기 전에 충분히 흔들어 주십시오.",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-22.mp3",
     options: [
       { text: "용액을 사용한 후에 버리라는 말입니다." },
       { text: "용액을 다른 병에 옮기라는 말입니다." },
@@ -343,12 +343,12 @@ const quizMetadata = [
     num: "23.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-23.mp3",
     options: [
-      { image: "set55-q23-a.png" },
-      { image: "set55-q23-b.png" },
-      { image: "set55-q23-c.png" },
-      { image: "set55-q23-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-26-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-23-2.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b25-02.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-c06-28-4.webp" }
     ],
     correct: 1,
     points: 2.5
@@ -358,12 +358,12 @@ const quizMetadata = [
     num: "24.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-24.mp3",
     options: [
-      { image: "set55-q24-a.png" },
-      { image: "set55-q24-b.png" },
-      { image: "set55-q24-c.png" },
-      { image: "set55-q24-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b1-28-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-23-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b1-25-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-24-4.webp" }
     ],
     correct: 3,
     points: 2.5
@@ -373,12 +373,12 @@ const quizMetadata = [
     num: "25.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-25.mp3",
     options: [
-      { image: "set55-q25-a.png" },
-      { image: "set55-q25-b.png" },
-      { image: "set55-q25-c.png" },
-      { image: "set55-q25-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-25-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b17-28-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b10-23-3.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b2-23-3.webp" }
     ],
     correct: 0,
     points: 2.5
@@ -388,12 +388,12 @@ const quizMetadata = [
     num: "26.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-26.mp3",
     options: [
-      { image: "set55-q26-a.png" },
-      { image: "set55-q26-b.png" },
-      { image: "set55-q26-c.png" },
-      { image: "set55-q26-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b25-28-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b24-24-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-26-3.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b17-26-2.webp" }
     ],
     correct: 2,
     points: 2.5
@@ -403,12 +403,12 @@ const quizMetadata = [
     num: "27.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-27.mp3",
     options: [
-      { image: "set55-q27-a.png" },
-      { image: "set55-q27-b.png" },
-      { image: "set55-q27-c.png" },
-      { image: "set55-q27-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c08-23-2.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-27-2.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b24-34-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b24-26-3.webp" }
     ],
     correct: 1,
     points: 2.5
@@ -418,12 +418,12 @@ const quizMetadata = [
     num: "28.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-28.mp3",
     options: [
-      { image: "set55-q28-a.png" },
-      { image: "set55-q28-b.png" },
-      { image: "set55-q28-c.png" },
-      { image: "set55-q28-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-c07-28-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-c05-24-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-c02-26-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-28-4.webp" }
     ],
     correct: 3,
     points: 2.5
@@ -434,7 +434,7 @@ const quizMetadata = [
     num: "29.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-29.mp3",
     options: [
       { text: "복도 끝에 있는 보관함입니다." },
       { text: "어제 오후에 도착했습니다." },
@@ -449,7 +449,7 @@ const quizMetadata = [
     num: "30.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-30.mp3",
     options: [
       { text: "그건 다음 달에 시작합니다." },
       { text: "이쪽 종이를 사용하면 됩니다." },
@@ -464,7 +464,7 @@ const quizMetadata = [
     num: "31.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-31.mp3",
     options: [
       { text: "주말에는 문을 닫습니다." },
       { text: "저는 그 영화를 보았습니다." },
@@ -479,7 +479,7 @@ const quizMetadata = [
     num: "32.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-32.mp3",
     options: [
       { text: "그 사람은 제 동료입니다." },
       { text: "아직 결정하지 못했습니다." },
@@ -495,7 +495,7 @@ const quizMetadata = [
     num: "33.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-33.mp3",
     options: [
       { text: "네, 그럼 제가 먼저 확인해 보겠습니다." },
       { text: "아니요, 어제 이미 다녀왔습니다." },
@@ -511,12 +511,12 @@ const quizMetadata = [
     num: "34.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-34.mp3",
     options: [
-      { image: "set55-q34-a.png" },
-      { image: "set55-q34-b.png" },
-      { image: "set55-q34-c.png" },
-      { image: "set55-q34-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b23-36-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b22-34-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-34-3.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-c01-36-1.webp" }
     ],
     correct: 2,
     points: 2.5
@@ -526,12 +526,12 @@ const quizMetadata = [
     num: "35.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-35.mp3",
     options: [
-      { image: "set55-q35-a.png" },
-      { image: "set55-q35-b.png" },
-      { image: "set55-q35-c.png" },
-      { image: "set55-q35-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-35-1.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b17-34-2.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b19-04.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/12/gpt-b17-36-1.webp" }
     ],
     correct: 0,
     points: 2.5
@@ -541,12 +541,12 @@ const quizMetadata = [
     num: "36.",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-36.mp3",
     options: [
-      { image: "set55-q36-a.png" },
-      { image: "set55-q36-b.png" },
-      { image: "set55-q36-c.png" },
-      { image: "set55-q36-d.png" }
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-04.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-24-4.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2026/11/gpt-b11-34-2.webp" },
+      { image: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c09-36-4.webp" }
     ],
     correct: 3,
     points: 2.5
@@ -557,7 +557,7 @@ const quizMetadata = [
     num: "37. 남자는 무엇을 배우려고 합니까?",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-37.mp3",
     options: [
       { text: "요리" },
       { text: "도예" },
@@ -572,7 +572,7 @@ const quizMetadata = [
     num: "38. 여자는 왜 약속 장소에 늦게 도착했습니까?",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-38.mp3",
     options: [
       { text: "버스를 잘못 타서" },
       { text: "길에서 지갑을 잃어버려서" },
@@ -587,7 +587,7 @@ const quizMetadata = [
     num: "39. 남자는 여자에게 무엇을 부탁합니까?",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-39.mp3",
     options: [
       { text: "식사 예약을 해 달라고 합니다." },
       { text: "회의 자료를 번역해 달라고 합니다." },
@@ -602,7 +602,7 @@ const quizMetadata = [
     num: "40. 두 사람은 어디에서 일하고 있습니까?",
     detail: "",
     image: "",
-    audio: "",
+    audio: "https://jettyland.wordpress.com/wp-content/uploads/2027/01/gpt-c9-40.mp3",
     options: [
       { text: "항구" },
       { text: "동물 병원" },
